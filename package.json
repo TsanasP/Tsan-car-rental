@@ -1,0 +1,8 @@
+{
+  "name": "my-car-rental",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ]
+}
